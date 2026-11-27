@@ -1151,7 +1151,7 @@ metafile = true
 
 [[files]]
 file = "mods/neovitae.pw.toml"
-hash = "a33a444be67d5cbbc719fae97078edb490984f2227fe51ef00da6dac6e6a8ae6"
+hash = "c7fc52e7609ffe319a34c4f8e1a0babe334646ebbdc21c2bf9a3b5c2346a0633"
 metafile = true
 
 [[files]]
